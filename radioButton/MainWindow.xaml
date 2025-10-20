@@ -6,7 +6,44 @@
         xmlns:local="clr-namespace:radioButton"
         mc:Ignorable="d"
         Title="MainWindow" Height="450" Width="800">
-    <Grid>
-        
+    <Grid RenderTransformOrigin="0.113,0.433">
+
+        <Grid.RowDefinitions>
+            <RowDefinition Height="75"></RowDefinition>
+            <RowDefinition Height="*"></RowDefinition>
+        </Grid.RowDefinitions>
+
+        <StackPanel Grid.Row="0">
+            <TextBlock Text="SEMÁFORO" FontSize="45" TextAlignment="Center" Foreground="BurlyWood"></TextBlock>
+        </StackPanel>
+
+
+        <StackPanel Grid.Row="1">
+            <Grid >
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*" ></ColumnDefinition>
+                    <ColumnDefinition Width="*"></ColumnDefinition>
+                </Grid.ColumnDefinitions>
+
+                <StackPanel Grid.Column="0">
+                    <RadioButton Margin="50,20,100,80">
+                        <TextBlock Text="Rojo"></TextBlock>
+                    </RadioButton>
+
+                    <RadioButton Margin="50,20,100,80">
+                        <TextBlock Text="Amarillo"></TextBlock>
+                    </RadioButton>
+
+                    <RadioButton Margin="50,20,100,80">
+                        <TextBlock Text="Verde"></TextBlock>
+                    </RadioButton>
+                </StackPanel>
+
+                <StackPanel Grid.Column="1">
+                    <Image Source="C:\Users\kalilinux\Downloads\Semaforo.png"></Image>
+                </StackPanel>
+            </Grid>
+
+        </StackPanel>
     </Grid>
 </Window>
